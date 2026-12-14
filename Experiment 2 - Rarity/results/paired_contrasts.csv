@@ -1,0 +1,8 @@
+contrast,MSE difference,95% CI low,95% CI high,seeds won
+"Rarity, common first vs Random buckets (pacing control)",1.3948286,-0.31183527410030365,3.7301259398460376,0/5
+"Rarity, common first vs Shuffled (no curriculum)",0.7804156,-0.6855519056320191,2.430804371833801,0/5
+"Rarity, common first vs Rarity, rare first",3.0355694,0.6727476745843888,6.974245703220366,0/5
+"Rarity, common first vs Volatility, calm first",1.2239978,-0.27292258813977244,3.386085850000381,0/5
+Rarity beyond volatility vs Random buckets (pacing control),-1.4425223,-4.338646233081818,0.8108215644955628,4/5
+"Volatility, calm first vs Random buckets (pacing control)",0.1708305,-1.8633629620075225,2.0206766366958613,3/5
+Random buckets (pacing control) vs Shuffled (no curriculum),-0.61441284,-1.8898789077997207,0.3208373494446271,3/5

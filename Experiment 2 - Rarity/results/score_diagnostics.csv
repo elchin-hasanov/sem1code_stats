@@ -1,0 +1,4 @@
+,Spearman with naive error,Spearman with volatility,"median year, easiest bucket","median year, hardest bucket"
+rarity,0.3032185732827618,0.8717167625665124,1993.0,1980.0
+volatility,0.27864347187898053,1.0,1993.0,1982.0
+rarity_beyond_volatility,0.13127981453511076,0.03313038589353109,1985.0,1980.0

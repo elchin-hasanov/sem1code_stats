@@ -1,0 +1,29 @@
+{
+  "csv_path": "data/2026-11-MD.csv",
+  "train_end": "2005-12-01",
+  "val_end": "2015-12-01",
+  "lookback": 24,
+  "horizons": 3,
+  "rarity_lengths": [
+    6,
+    12,
+    24
+  ],
+  "rarity_m": 2,
+  "n_buckets": 4,
+  "epochs_per_bucket": 6,
+  "epochs": 40,
+  "batch_size": 32,
+  "hidden": 64,
+  "dropout": 0.2,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "seeds": [
+    11,
+    23,
+    37,
+    41,
+    59
+  ],
+  "out_dir": "results"
+}
