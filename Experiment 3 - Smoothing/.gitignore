@@ -1,0 +1,7 @@
+# Local datasets and model artifacts
+data/
+artifacts/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
