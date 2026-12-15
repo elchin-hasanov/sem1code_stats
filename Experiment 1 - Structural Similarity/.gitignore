@@ -1,0 +1,7 @@
+*.pt
+*.err
+*.log
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+2026-rev-08-MD.csv
